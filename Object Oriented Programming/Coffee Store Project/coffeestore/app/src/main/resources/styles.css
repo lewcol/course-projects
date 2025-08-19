@@ -1,0 +1,118 @@
+.root {
+    -fx-font-size: 14px;
+    -fx-font-family: Verdana, sans-serif;
+    -fx-background-color: rgb(100,100,100);
+    -fx-padding: 50px;
+}
+
+#pane-top {
+    -fx-alignment: center;
+}
+
+#pane-top > * {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+}
+
+#error-heading {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+#pane-center {
+    -fx-padding: 30px 0 0 0;
+}
+
+#table-buttons {
+    -fx-padding: 15px 0px 5px 0;
+    -fx-spacing: 5;
+}
+
+#form > * {
+    -fx-padding: 5px 0 0 0;
+}
+
+.table-view * {
+    -fx-background-color: #383838;
+}
+
+.column-header-background {
+    -fx-background-color: #383838;
+}
+
+.column-header-background .label {
+    -fx-text-fill: white;
+}
+
+.table-row-cell * {
+    -fx-text-fill: white;
+    -fx-background-color: #585858;
+}
+
+.table-row-cell:odd * {
+    -fx-background-color: #383838;
+}
+
+.table-row-cell:filled:selected * {
+    -fx-background-color: #9595ff;
+}
+
+.placeholder * {
+    -fx-text-fill: white;
+}
+
+.button { 
+    -fx-background-color: #2f4f4f; 
+    -fx-text-fill: white; 
+    -fx-padding: 10px 15px 10px 15px;
+ }
+
+ #pane-bottom {
+    -fx-padding: 15px 0px 0 0;
+    -fx-font-size: 18px;
+    -fx-alignment: center-right;
+}
+
+#save-prompt {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+#save-buttons {
+    -fx-padding: 10px 0 0 0;
+    -fx-font-size: 24px;
+    -fx-alignment: center;
+}
+
+#save-screen {
+    -fx-alignment: center;
+}
+
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-border-color: #a8a8a8;
+    -fx-background-color: #383838;
+    -fx-border-width: 2px;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: #677e7e; 
+    -fx-border-radius: 5px;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab > .tab-container > .tab-label {
+    -fx-text-fill: white; 
+}
+
+#total-price {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+#total-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
